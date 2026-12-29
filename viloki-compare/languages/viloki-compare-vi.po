@@ -1,0 +1,332 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Viloki Compare 1.0.0\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: viloki-compare\n"
+
+#: includes/class-viloki-compare-admin.php:27
+#: includes/class-viloki-compare-admin.php:28
+msgid "Viloki Compare"
+msgstr "Viloki Compare"
+
+#: includes/class-viloki-compare-admin.php:131
+#: includes/class-viloki-compare-frontend.php:80
+#: includes/class-viloki-compare-settings.php:26
+msgid "Compare"
+msgstr "So sánh"
+
+#: includes/class-viloki-compare-admin.php:175
+#: includes/class-viloki-compare-admin.php:220
+msgid "General settings"
+msgstr "Cài đặt chung"
+
+#: includes/class-viloki-compare-admin.php:176
+#: includes/class-viloki-compare-admin.php:289
+msgid "Comparison tables"
+msgstr "Bảng so sánh"
+
+#: includes/class-viloki-compare-admin.php:207
+msgid "Save Options"
+msgstr "Lưu cài đặt"
+
+#: includes/class-viloki-compare-admin.php:209
+msgid "Reset the settings of this tab to their defaults?"
+msgstr "Đặt lại cài đặt của tab này về mặc định?"
+
+#: includes/class-viloki-compare-admin.php:209
+msgid "Reset Defaults"
+msgstr "Đặt lại mặc định"
+
+#: includes/class-viloki-compare-admin.php:221
+msgid "Set the general behavior of the plugin."
+msgstr "Thiết lập cách hoạt động chung của plugin."
+
+#: includes/class-viloki-compare-admin.php:225
+msgid "\"Compare\" button"
+msgstr "Nút \"So sánh\""
+
+#: includes/class-viloki-compare-admin.php:228
+msgid "Compare style"
+msgstr "Kiểu nút so sánh"
+
+#: includes/class-viloki-compare-admin.php:229
+msgid "Button"
+msgstr "Nút"
+
+#: includes/class-viloki-compare-admin.php:230
+msgid "Textual link"
+msgstr "Liên kết chữ"
+
+#: includes/class-viloki-compare-admin.php:231
+msgid "Checkbox"
+msgstr "Hộp kiểm"
+
+#: includes/class-viloki-compare-admin.php:233
+msgid "Link/Button label"
+msgstr "Nhãn của nút/liên kết"
+
+#: includes/class-viloki-compare-admin.php:234
+msgid "Show compare in:"
+msgstr "Hiện nút so sánh ở:"
+
+#: includes/class-viloki-compare-admin.php:235
+msgid "Shop page"
+msgstr "Trang cửa hàng"
+
+#: includes/class-viloki-compare-admin.php:236
+msgid "Product pages"
+msgstr "Trang sản phẩm"
+
+#: includes/class-viloki-compare-admin.php:237
+msgid "Both"
+msgstr "Cả hai"
+
+#: includes/class-viloki-compare-admin.php:239
+msgid "Show table when:"
+msgstr "Hiện bảng khi:"
+
+#: includes/class-viloki-compare-admin.php:240
+msgid "The user clicks \"View comparison\" or the button of an added product"
+msgstr "Khách bấm \"Xem so sánh\" hoặc bấm nút của sản phẩm đã thêm"
+
+#: includes/class-viloki-compare-admin.php:241
+msgid "The user adds a product to the list"
+msgstr "Khách thêm sản phẩm vào danh sách"
+
+#: includes/class-viloki-compare-admin.php:248
+msgid "Compare list"
+msgstr "Danh sách so sánh"
+
+#: includes/class-viloki-compare-admin.php:251
+msgid "Maximum number of products"
+msgstr "Số sản phẩm tối đa"
+
+#. translators: 1: smallest allowed value, 2: largest allowed value
+#: includes/class-viloki-compare-admin.php:258
+#, php-format
+msgid "How many products a customer can compare at once (%1$d to %2$d)."
+msgstr "Số sản phẩm khách có thể so sánh cùng lúc (%1$d đến %2$d)."
+
+#: includes/class-viloki-compare-admin.php:263
+msgid "Compare page"
+msgstr "Trang so sánh"
+
+#: includes/class-viloki-compare-admin.php:272
+msgid "The page must contain the [viloki_compare] shortcode or the \"Product comparison\" block."
+msgstr "Trang phải chứa shortcode [viloki_compare] hoặc block \"So sánh sản phẩm\"."
+
+#: includes/class-viloki-compare-admin.php:277
+msgid "Add the compare counter to the header (block themes)"
+msgstr "Thêm bộ đếm so sánh vào header (block theme)"
+
+#: includes/class-viloki-compare-admin.php:290
+msgid "Configure the options for the comparison tables displayed in your shop."
+msgstr "Tùy chỉnh bảng so sánh hiển thị trong cửa hàng."
+
+#: includes/class-viloki-compare-admin.php:294
+msgid "Table options"
+msgstr "Tùy chọn bảng"
+
+#: includes/class-viloki-compare-admin.php:296
+msgid "Table title"
+msgstr "Tiêu đề bảng"
+
+#: includes/class-viloki-compare-admin.php:301
+msgid "Table content"
+msgstr "Nội dung bảng"
+
+#: includes/class-viloki-compare-admin.php:303
+msgid "In comparison table show:"
+msgstr "Hiện trong bảng so sánh:"
+
+#: includes/class-viloki-compare-admin.php:304
+msgid "Select the fields to be displayed in the comparison table and arrange them by dragging and dropping (WooCommerce attributes are also included)."
+msgstr "Chọn các trường hiển thị trong bảng so sánh và kéo thả để sắp xếp (gồm cả thuộc tính WooCommerce)."
+
+#: includes/class-viloki-compare-admin.php:306
+msgid "No field is selected yet: the table only shows product names."
+msgstr "Chưa chọn trường nào: bảng chỉ hiện tên sản phẩm."
+
+#: includes/class-viloki-compare-admin.php:326
+msgid "Image format"
+msgstr "Định dạng ảnh"
+
+#: includes/class-viloki-compare-admin.php:329
+msgid "Product image"
+msgstr "Ảnh sản phẩm"
+
+#: includes/class-viloki-compare-admin.php:330
+msgid "Use original format"
+msgstr "Dùng ảnh gốc"
+
+#: includes/class-viloki-compare-admin.php:331
+msgid "Use thumbnail"
+msgstr "Dùng ảnh thu nhỏ"
+
+#: includes/class-viloki-compare-blocks.php:36
+#: includes/class-viloki-compare-blocks.php:50
+msgid "Product comparison"
+msgstr "So sánh sản phẩm"
+
+#: includes/class-viloki-compare-blocks.php:37
+msgid "The products in the visitor's compare list are shown here."
+msgstr "Các sản phẩm trong danh sách so sánh của khách sẽ hiện ở đây."
+
+#: includes/class-viloki-compare-blocks.php:38
+msgid "Shows the compare button of the current product. Use it in a product template or the single product template."
+msgstr "Hiện nút so sánh của sản phẩm hiện tại. Dùng trong mẫu danh sách sản phẩm hoặc mẫu trang sản phẩm."
+
+#: includes/class-viloki-compare-blocks.php:39
+msgid "The number shown here is an example; visitors see the number of products in their compare list."
+msgstr "Số ở đây chỉ là ví dụ; khách sẽ thấy số sản phẩm trong danh sách của họ."
+
+#: includes/class-viloki-compare-blocks.php:45
+msgid "Compare button"
+msgstr "Nút so sánh"
+
+#: includes/class-viloki-compare-blocks.php:46
+msgid "Compare button for the current product."
+msgstr "Nút so sánh cho sản phẩm hiện tại."
+
+#: includes/class-viloki-compare-blocks.php:51
+msgid "Table comparing the products in the visitor's compare list."
+msgstr "Bảng so sánh các sản phẩm trong danh sách của khách."
+
+#: includes/class-viloki-compare-blocks.php:55
+msgid "Compare counter"
+msgstr "Bộ đếm so sánh"
+
+#: includes/class-viloki-compare-blocks.php:56
+msgid "Icon with the number of products in the compare list, linking to the compare page."
+msgstr "Biểu tượng kèm số sản phẩm trong danh sách so sánh, dẫn tới trang so sánh."
+
+#: includes/class-viloki-compare-blocks.php:82
+#: includes/class-viloki-compare-frontend.php:188
+#: includes/class-viloki-compare-settings.php:33
+msgid "Compare products"
+msgstr "So sánh sản phẩm"
+
+#: includes/class-viloki-compare-frontend.php:61
+msgid "Product added to comparison!"
+msgstr "Đã thêm sản phẩm vào danh sách so sánh!"
+
+#: includes/class-viloki-compare-frontend.php:62
+msgid "View comparison"
+msgstr "Xem so sánh"
+
+#: includes/class-viloki-compare-frontend.php:64
+msgid "No products selected for comparison."
+msgstr "Chưa có sản phẩm nào để so sánh."
+
+#: includes/class-viloki-compare-frontend.php:65
+#: includes/class-viloki-compare-frontend.php:167
+msgid "Loading…"
+msgstr "Đang tải…"
+
+#: includes/class-viloki-compare-frontend.php:66
+msgid "Could not load the comparison."
+msgstr "Không tải được bảng so sánh."
+
+#: includes/class-viloki-compare-frontend.php:67
+msgid "Try again"
+msgstr "Thử lại"
+
+#: includes/class-viloki-compare-frontend.php:68
+msgid "Something went wrong. Please try again."
+msgstr "Có lỗi xảy ra. Vui lòng thử lại."
+
+#. translators: %s: product name
+#: includes/class-viloki-compare-frontend.php:70
+#, php-format
+msgid "Remove %s from comparison"
+msgstr "Xóa %s khỏi danh sách so sánh"
+
+#: includes/class-viloki-compare-frontend.php:71
+#: includes/class-viloki-compare-frontend.php:193
+msgid "Close"
+msgstr "Đóng"
+
+#: includes/class-viloki-compare-frontend.php:72
+msgid "Product added to cart successfully!"
+msgstr "Đã thêm sản phẩm vào giỏ hàng!"
+
+#: includes/class-viloki-compare-frontend.php:73
+msgid "Could not add the product to your cart."
+msgstr "Không thêm được sản phẩm vào giỏ hàng."
+
+#: includes/class-viloki-compare-frontend.php:168
+msgid "Please enable JavaScript to compare products."
+msgstr "Vui lòng bật JavaScript để so sánh sản phẩm."
+
+#: includes/class-viloki-compare-rest.php:200
+msgid "In stock"
+msgstr "Còn hàng"
+
+#: includes/class-viloki-compare-settings.php:69
+msgid "Image"
+msgstr "Ảnh"
+
+#: includes/class-viloki-compare-settings.php:70
+msgid "Title"
+msgstr "Tên sản phẩm"
+
+#: includes/class-viloki-compare-settings.php:71
+msgid "Price"
+msgstr "Giá"
+
+#: includes/class-viloki-compare-settings.php:72
+msgid "Description"
+msgstr "Mô tả"
+
+#: includes/class-viloki-compare-settings.php:73
+msgid "SKU"
+msgstr "Mã sản phẩm"
+
+#: includes/class-viloki-compare-settings.php:74
+msgid "Availability"
+msgstr "Tình trạng"
+
+#: includes/class-viloki-compare-settings.php:75
+msgid "Weight"
+msgstr "Cân nặng"
+
+#: includes/class-viloki-compare-settings.php:76
+msgid "Dimensions"
+msgstr "Kích thước"
+
+#: includes/class-viloki-compare-settings.php:79
+msgid "Brand"
+msgstr "Thương hiệu"
+
+#: includes/class-viloki-compare-settings.php:85
+msgid "Add to cart"
+msgstr "Thêm vào giỏ"
+
+#: includes/class-viloki-compare-settings.php:86
+msgid "Rating"
+msgstr "Đánh giá"
+
+#: includes/class-viloki-compare-settings.php:87
+msgid "Repeat price"
+msgstr "Lặp lại giá"
+
+#: includes/class-viloki-compare-storage.php:55
+msgid "This product is not available."
+msgstr "Sản phẩm này không khả dụng."
+
+#. translators: %d: maximum number of products
+#: includes/class-viloki-compare-storage.php:84
+#, php-format
+msgid "You can compare up to %d products. Please remove one first."
+msgstr "Bạn chỉ có thể so sánh tối đa %d sản phẩm. Vui lòng xóa bớt một sản phẩm trước."
+
+#: viloki-compare.php:44
+msgid "Viloki Compare requires WooCommerce to be installed and active."
+msgstr "Viloki Compare cần WooCommerce được cài đặt và kích hoạt."
+
+#: viloki-compare.php:45
+msgid "Viloki Compare requires WordPress 6.6 or newer."
+msgstr "Viloki Compare cần WordPress 6.6 trở lên."

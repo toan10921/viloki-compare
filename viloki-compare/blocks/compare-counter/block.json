@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "viloki/compare-counter",
+	"title": "Compare counter",
+	"category": "woocommerce",
+	"icon": "update",
+	"description": "Icon with the number of products in the compare list, linking to the compare page.",
+	"keywords": [ "compare", "comparison" ],
+	"textdomain": "viloki-compare",
+	"supports": {
+		"html": false,
+		"color": { "text": true, "background": true, "link": false },
+		"typography": { "fontSize": true },
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "viloki-compare-blocks",
+	"editorStyle": "viloki-compare-blocks-editor"
+}

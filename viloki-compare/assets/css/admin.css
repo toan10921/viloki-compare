@@ -1,0 +1,199 @@
+/* Settings page. Loaded on that page only. */
+.viloki-compare-admin {
+    margin: 20px;
+}
+.viloki-compare-admin-header {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 25px !important;
+}
+.viloki-compare-logo {
+    font: italic 700 30px Georgia, serif;
+    color: #005b7c;
+    letter-spacing: -1px;
+}
+.viloki-compare-plugin-name {
+    color: #007cba;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.viloki-compare-settings {
+    display: flex;
+}
+
+/* Tabs */
+.viloki-compare-nav {
+    width: 220px;
+    flex-shrink: 0;
+    padding-top: 10px;
+}
+.viloki-compare-nav-tab {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    border-left: 3px solid transparent;
+    color: #555;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.viloki-compare-nav-tab .dashicons {
+    color: #a0a5aa;
+}
+.viloki-compare-nav-tab:hover {
+    color: #007cba;
+    background: rgba(255, 255, 255, 0.5);
+}
+.viloki-compare-nav-tab.is-active {
+    background: linear-gradient(to right, #eef7fb, transparent);
+    color: #000;
+    border-left-color: #007cba;
+}
+.viloki-compare-nav-tab.is-active .dashicons {
+    color: #007cba;
+}
+
+/* Form */
+.viloki-compare-form {
+    flex-grow: 1;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+.viloki-compare-section-title {
+    padding: 30px 40px 10px;
+}
+.viloki-compare-section-title h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 400;
+}
+.viloki-compare-section-title p {
+    margin: 10px 0 0;
+    color: #72777c;
+    font-size: 14px;
+}
+.viloki-compare-row {
+    display: flex;
+    margin: 0 40px;
+    padding: 30px 0;
+    border-bottom: 1px solid #eee;
+}
+.viloki-compare-row-label {
+    width: 220px;
+    flex-shrink: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+.viloki-compare-row-fields {
+    flex-grow: 1;
+    max-width: 800px;
+}
+.viloki-compare-field + .viloki-compare-field {
+    margin-top: 24px;
+}
+.viloki-compare-field-label {
+    display: block;
+    margin-bottom: 10px;
+    padding: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+.viloki-compare-radio {
+    display: block;
+    margin-bottom: 10px;
+}
+.viloki-compare-hint {
+    padding: 8px 12px;
+    background: #fff8e5;
+    border-left: 4px solid #ffb900;
+}
+
+/* Sortable fields */
+.viloki-compare-sortable {
+    margin: 15px 0 0;
+}
+.viloki-compare-sortable-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 0 0 -1px;
+    padding: 12px 15px;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    cursor: grab;
+}
+.viloki-compare-sortable-item.ui-sortable-helper {
+    cursor: grabbing;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.viloki-compare-drag {
+    color: #a0a5aa;
+}
+.viloki-compare-sortable-label {
+    flex-grow: 1;
+    font-size: 14px;
+}
+
+/* Toggle switch */
+.viloki-compare-toggle {
+    position: relative;
+    width: 44px;
+    height: 24px;
+}
+.viloki-compare-toggle input {
+    position: absolute;
+    opacity: 0;
+}
+.viloki-compare-slider {
+    position: absolute;
+    inset: 0;
+    border-radius: 24px;
+    background: #dcdcdc;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.viloki-compare-slider::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+}
+.viloki-compare-toggle input:checked + .viloki-compare-slider {
+    background: #81d742;
+}
+.viloki-compare-toggle input:checked + .viloki-compare-slider::before {
+    transform: translateX(20px);
+}
+.viloki-compare-toggle input:focus-visible + .viloki-compare-slider {
+    box-shadow: 0 0 0 2px #007cba;
+}
+
+.viloki-compare-submit {
+    display: flex;
+    gap: 10px;
+    padding: 20px 40px;
+    background: #f8f8f8;
+}
+
+@media (max-width: 960px) {
+    .viloki-compare-settings,
+    .viloki-compare-row {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .viloki-compare-row {
+        margin: 0 20px;
+    }
+}

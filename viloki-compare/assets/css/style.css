@@ -1,0 +1,422 @@
+/* ------------------------------------------------------------------
+ * Compare button
+ * ------------------------------------------------------------------ */
+.viloki-compare-button-container {
+    display: inline-flex;
+    vertical-align: middle;
+    min-height: 40px; /* no jump when React draws the button */
+    margin: 0 5px;
+    line-height: 1;
+}
+.viloki-compare-button-container.viloki-compare-style-button {
+    min-width: 40px;
+}
+.viloki-compare-button-container .viloki-compare-button {
+    display: inline-flex;
+    align-items: center;
+    color: inherit;
+    cursor: pointer;
+}
+.viloki-compare-style-button .viloki-compare-button {
+    justify-content: center;
+    box-sizing: border-box;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #333;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+.viloki-compare-style-button .viloki-compare-button:hover,
+.viloki-compare-style-button .viloki-compare-button.viloki-compare-added {
+    background: #333;
+    border-color: #333;
+    color: #fff;
+}
+.viloki-compare-button svg {
+    width: 18px;
+    height: 18px;
+}
+.viloki-compare-style-link .viloki-compare-button {
+    text-decoration: underline;
+}
+.viloki-compare-style-link .viloki-compare-button:hover {
+    text-decoration: none;
+}
+.viloki-compare-style-checkbox .viloki-compare-button {
+    gap: 6px;
+    text-decoration: none;
+}
+.viloki-compare-checkbox {
+    position: relative;
+    box-sizing: border-box;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    background: #fff;
+}
+.viloki-compare-button:hover .viloki-compare-checkbox {
+    border-color: #333;
+}
+.viloki-compare-added .viloki-compare-checkbox {
+    background: #333;
+    border-color: #333;
+}
+.viloki-compare-added .viloki-compare-checkbox::after {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 1px;
+    width: 4px;
+    height: 8px;
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Product page: quantity, add to cart, wishlist and compare on one line */
+.woocommerce div.product form.cart:not(.variations_form):not(.grouped_form) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+.single-product .viloki-compare-button-container {
+    margin: 0;
+}
+
+/* Out-of-stock products: Viloki Wishlist prints its button as a full-width block */
+.viloki-standalone-wishlist:has(+ .viloki-compare-button-container) {
+    display: inline-block;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Product templates in block themes */
+.wc-block-product .wp-block-viloki-compare-button,
+.wp-block-woocommerce-product-template .wp-block-viloki-compare-button {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/* ------------------------------------------------------------------
+ * Table
+ * ------------------------------------------------------------------ */
+.viloki-compare {
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #1f2937;
+}
+.viloki-compare .viloki-compare-title {
+    margin: 0 0 40px;
+    font: 400 42px/1.2 Georgia, serif;
+    color: #111;
+    letter-spacing: -0.01em;
+}
+.viloki-compare-message {
+    padding: 30px;
+    text-align: center;
+}
+.viloki-compare-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 20px;
+}
+.viloki-compare-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+}
+.viloki-compare-table th,
+.viloki-compare-table td {
+    padding: 30px 40px;
+    border: 0;
+    border-bottom: 1px solid #eee;
+    background: #fff;
+    text-align: center;
+    vertical-align: middle;
+}
+.viloki-compare-table td {
+    min-width: 200px;
+}
+.viloki-compare-table th {
+    position: sticky;
+    left: 0;
+    z-index: 10;
+    width: 200px;
+    color: #000;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: left;
+}
+.viloki-compare-table td.viloki-compare-removing {
+    opacity: 0.3;
+    transition: opacity 0.3s;
+}
+
+.viloki-compare-image {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 280px;
+    max-width: 100%;
+    height: 400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.viloki-compare-image img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 360px;
+    object-fit: contain;
+}
+
+/* A button, so theme button styles have to be undone */
+.viloki-compare button.viloki-compare-remove {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    color: #000;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+.viloki-compare button.viloki-compare-remove:hover {
+    background: #f0f0f0;
+}
+.viloki-compare-image .viloki-compare-remove {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+}
+
+.viloki-compare-product-name {
+    color: #333;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+.viloki-compare-product-name + .viloki-compare-remove {
+    margin-top: 12px !important;
+}
+.viloki-compare-price {
+    color: #c08d5d;
+    font: 700 18px system-ui, -apple-system, sans-serif;
+}
+.viloki-compare-price del {
+    margin-right: 5px;
+    color: #aaa;
+    font-size: 14px;
+    font-weight: 400;
+}
+.viloki-compare-price ins {
+    text-decoration: none;
+}
+.viloki-compare .star-rating {
+    float: none;
+    margin: 0 auto;
+}
+.viloki-compare a.viloki-compare-cart {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #111;
+    color: #fff;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+.viloki-compare a.viloki-compare-cart:hover {
+    background: #333;
+}
+.viloki-compare a.viloki-compare-cart.is-busy {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.viloki-compare-spinner {
+    width: 36px;
+    height: 36px;
+    margin: 80px auto;
+    border: 3px solid #eee;
+    border-top-color: #333;
+    border-radius: 50%;
+    animation: viloki-compare-spin 0.8s linear infinite;
+}
+@keyframes viloki-compare-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ------------------------------------------------------------------
+ * Popup and full screen view
+ * ------------------------------------------------------------------ */
+.viloki-compare-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 99999999;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background: #fff;
+    animation: viloki-compare-fade-in 0.3s ease-out;
+}
+@keyframes viloki-compare-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+body.viloki-compare-modal-open {
+    overflow: hidden;
+}
+body.viloki-compare-full-screen {
+    margin: 0;
+    background: #fff;
+}
+.viloki-compare-content {
+    box-sizing: border-box;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 60px 40px;
+}
+.viloki-compare-close,
+.viloki-compare-modal button.viloki-compare-close {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    color: #333;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.viloki-compare-close:hover {
+    transform: rotate(90deg);
+}
+.viloki-compare-close svg {
+    width: 25px;
+    height: 25px;
+}
+
+/* ------------------------------------------------------------------
+ * Toast
+ * ------------------------------------------------------------------ */
+.viloki-compare-toast {
+    position: fixed;
+    bottom: 50px;
+    left: 50%;
+    z-index: 100000001;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-sizing: border-box;
+    width: max-content;
+    max-width: calc(100vw - 40px);
+    padding: 16px 20px;
+    border-left: 4px solid #4caf50;
+    border-radius: 4px;
+    background: #333;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    color: #fff;
+    font-size: 14px;
+    transform: translateX(-50%);
+}
+.viloki-compare-toast.is-error {
+    border-left-color: #e53935;
+}
+.viloki-compare-toast a,
+.viloki-compare-toast a:hover {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
+/* ------------------------------------------------------------------
+ * Counter block
+ * ------------------------------------------------------------------ */
+.wp-block-viloki-compare-counter {
+    display: inline-flex;
+    align-items: center;
+}
+.viloki-compare-counter {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    color: inherit;
+    font-size: 1.25em;
+    line-height: 1;
+    text-decoration: none;
+}
+.viloki-compare-counter:hover {
+    opacity: 0.8;
+}
+.viloki-compare-count {
+    position: absolute;
+    top: -0.6em;
+    right: -0.9em;
+    box-sizing: border-box;
+    min-width: 1.5em;
+    padding: 0 0.35em;
+    border-radius: 1em;
+    background: #000;
+    color: #fff;
+    font-size: 0.55em;
+    font-weight: 600;
+    line-height: 1.5em;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .viloki-compare-content {
+        padding: 60px 15px 30px;
+    }
+    .viloki-compare .viloki-compare-title {
+        margin-bottom: 20px;
+        font-size: 28px;
+    }
+    .viloki-compare-table th,
+    .viloki-compare-table td {
+        padding: 15px 12px;
+    }
+    .viloki-compare-table th {
+        width: 90px;
+        font-size: 13px;
+    }
+    .viloki-compare-table td {
+        min-width: 130px;
+    }
+    .viloki-compare-image {
+        width: 130px;
+        height: 180px;
+        padding: 5px;
+    }
+    .viloki-compare-image img {
+        max-height: 170px;
+    }
+    .viloki-compare-image .viloki-compare-remove {
+        right: 5px;
+        bottom: 5px;
+    }
+}
