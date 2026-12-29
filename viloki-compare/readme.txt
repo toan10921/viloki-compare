@@ -46,7 +46,7 @@ The files in `build/` are compiled from the readable source in `src/`, which is 
 1. Install and activate WooCommerce.
 2. Install and activate Viloki Compare.
 3. A "Compare" page is created automatically.
-4. Go to Viloki Compare > Comparison tables and turn on the rows you want to show. No row is on at first.
+4. Go to Viloki Compare > Comparison tables to choose the rows of the table. Image, title, price, description, availability, add to cart and rating are on at first.
 5. Go to Viloki Compare > General settings to choose the button style and where it appears.
 
 == Frequently Asked Questions ==
@@ -57,7 +57,7 @@ Yes. WooCommerce must be installed and active.
 
 = The table only shows product names. Why? =
 
-No row is selected yet. Turn on the rows you want in Viloki Compare > Comparison tables.
+Every row is turned off. Turn on the rows you want in Viloki Compare > Comparison tables.
 
 = Can I use my own page for the comparison? =
 

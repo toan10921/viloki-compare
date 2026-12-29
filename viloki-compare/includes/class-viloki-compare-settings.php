@@ -32,7 +32,8 @@ class Viloki_Compare_Settings {
             'tables'  => array(
                 'table_title'  => __( 'Compare products', 'viloki-compare' ),
                 'image_format' => 'original', // original, thumbnail
-                'fields'       => array(),    // enabled field keys
+                // enabled field keys
+                'fields'       => array( 'image', 'title', 'price', 'description', 'availability', 'add-to-cart', 'rating' ),
                 'field_order'  => array(),    // every field key, in display order
             ),
         );
