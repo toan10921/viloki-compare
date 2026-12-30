@@ -11,7 +11,7 @@
 import { createRoot } from '@wordpress/element';
 import domReady from '@wordpress/dom-ready';
 import config from './config';
-import { load, loadTable, showToast } from './store';
+import { load, loadTable } from './store';
 import { placeButtons } from './placement';
 import CompareButton from './CompareButton';
 import CompareCounter from './CompareCounter';
@@ -82,13 +82,4 @@ domReady( () => {
 			( hasList ? loadTable() : load() ).catch( () => {} );
 		}
 	} );
-
-	// Products added to the cart with WooCommerce's own AJAX buttons
-	if ( window.jQuery ) {
-		window
-			.jQuery( document.body )
-			.on( 'added_to_cart', () =>
-				showToast( { text: config.i18n.added_to_cart } )
-			);
-	}
 } );
